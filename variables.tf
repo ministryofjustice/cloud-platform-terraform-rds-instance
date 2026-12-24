@@ -115,6 +115,12 @@ variable "performance_insights_enabled" {
   default     = false
 }
 
+variable "iam_database_authentication_enabled" {
+  type        = bool
+  description = "Enable IAM database authentication, so database users granted rds_iam log in with short-lived IAM tokens instead of passwords. Password logins for other users, including the master user, are unaffected. Supported for PostgreSQL, MySQL and MariaDB."
+  default     = false
+}
+
 variable "enable_rds_auto_start_stop" {
   type        = bool
   description = "Enable auto start and stop of the RDS instances during 10:00 PM - 6:00 AM for cost saving"
